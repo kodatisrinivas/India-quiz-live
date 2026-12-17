@@ -19,171 +19,39 @@
       width: 100%;
       max-width: 480px;
       background: rgba(255, 255, 255, 0.08);
-      backdrop-filter: blur(12px);
       border: 1px solid rgba(255, 215, 0, 0.35);
       border-radius: 22px;
       padding: 20px;
       box-shadow: 0 20px 50px rgba(0,0,0,0.45);
     }
-    .header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 14px;
-    }
-    .badge {
-      background: linear-gradient(90deg, #ff9933, #f59e0b);
-      color: #111;
-      font-weight: 800;
-      padding: 5px 12px;
-      border-radius: 99px;
-      font-size: 12px;
-      letter-spacing: 0.5px;
-    }
-    .mode-pill {
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 99px;
-      background: rgba(34, 197, 94, 0.2);
-      border: 1px solid #4ade80;
-      color: #86efac;
-      margin-left: 6px;
-    }
-    .mode-pill.offline {
-      background: rgba(234, 179, 8, 0.2);
-      border-color: #facc15;
-      color: #fde047;
-    }
-    .sound-btn {
-      background: rgba(255,255,255,0.15);
-      border: 1px solid rgba(255,255,255,0.3);
-      color: #fff;
-      border-radius: 50%;
-      width: 36px;
-      height: 36px;
-      font-size: 16px;
-      cursor: pointer;
-    }
+    .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+    .badge { background: linear-gradient(90deg, #ff9933, #f59e0b); color: #111; font-weight: 800; padding: 5px 12px; border-radius: 99px; font-size: 12px; }
+    .mode-pill { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 99px; background: rgba(34, 197, 94, 0.2); border: 1px solid #4ade80; color: #86efac; margin-left: 6px; }
+    .mode-pill.offline { background: rgba(234, 179, 8, 0.2); border-color: #facc15; color: #fde047; }
+    .sound-btn { background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); color: #fff; border-radius: 50%; width: 36px; height: 36px; font-size: 16px; cursor: pointer; }
     h1 { text-align: center; font-size: 24px; color: #ffd700; margin-bottom: 6px; }
     .sub { text-align: center; font-size: 13px; color: #cbd5e1; margin-bottom: 20px; line-height: 1.5; }
     .start-btn, .next-btn {
-      width: 100%;
-      padding: 14px;
-      border: none;
-      border-radius: 14px;
-      font-size: 17px;
-      font-weight: 700;
-      background: linear-gradient(90deg, #f59e0b, #fbbf24);
-      color: #111;
-      cursor: pointer;
+      width: 100%; padding: 14px; border: none; border-radius: 14px; font-size: 17px; font-weight: 700;
+      background: linear-gradient(90deg, #f59e0b, #fbbf24); color: #111; cursor: pointer;
       box-shadow: 0 6px 18px rgba(245, 158, 11, 0.4);
     }
-    .stats {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: rgba(0,0,0,0.28);
-      padding: 10px 14px;
-      border-radius: 12px;
-      margin-bottom: 14px;
-      font-size: 14px;
-      font-weight: 700;
-    }
-    .timer-wrap {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 14px;
-    }
-    .timer-bar-bg {
-      flex: 1;
-      height: 10px;
-      background: rgba(255,255,255,0.15);
-      border-radius: 99px;
-      overflow: hidden;
-    }
-    .timer-bar {
-      height: 100%;
-      width: 100%;
-      background: linear-gradient(90deg, #22c55e, #eab308, #ef4444);
-      transition: width 1s linear;
-    }
-    .timer-num {
-      min-width: 36px;
-      text-align: right;
-      font-weight: 800;
-      color: #ffd700;
-    }
-    .cat {
-      display: inline-block;
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.8px;
-      color: #38bdf8;
-      font-weight: 700;
-    }
-    .question {
-      font-size: 18px;
-      line-height: 1.45;
-      font-weight: 600;
-      margin-bottom: 16px;
-      min-height: 60px;
-    }
+    .stats { display: flex; justify-content: space-between; align-items: center; background: rgba(0,0,0,0.28); padding: 10px 14px; border-radius: 12px; margin-bottom: 14px; font-size: 14px; font-weight: 700; }
+    .timer-wrap { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; }
+    .timer-bar-bg { flex: 1; height: 10px; background: rgba(255,255,255,0.15); border-radius: 99px; overflow: hidden; }
+    .timer-bar { height: 100%; width: 100%; background: linear-gradient(90deg, #22c55e, #eab308, #ef4444); transition: width 1s linear; }
+    .timer-num { min-width: 36px; text-align: right; font-weight: 800; color: #ffd700; }
+    .cat { display: inline-block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.8px; color: #38bdf8; font-weight: 700; }
+    .question { font-size: 18px; line-height: 1.45; font-weight: 600; margin-bottom: 16px; min-height: 60px; }
     .options { display: grid; gap: 10px; margin-bottom: 14px; }
-    .opt {
-      width: 100%;
-      text-align: left;
-      padding: 13px 14px;
-      border-radius: 12px;
-      border: 1px solid rgba(255,255,255,0.22);
-      background: rgba(255,255,255,0.08);
-      color: #fff;
-      font-size: 15px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: 0.2s;
-    }
-    .opt:hover:not(:disabled) { background: rgba(255,215,0,0.18); border-color: #ffd700; }
+    .opt { width: 100%; text-align: left; padding: 13px 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.22); background: rgba(255,255,255,0.08); color: #fff; font-size: 15px; font-weight: 600; cursor: pointer; }
     .opt.correct { background: #16a34a !important; border-color: #4ade80 !important; color: #fff; }
     .opt.wrong { background: #dc2626 !important; border-color: #f87171 !important; color: #fff; }
     .opt.hidden { visibility: hidden; }
-    .lifelines {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 12px;
-      gap: 8px;
-    }
-    .life-btn {
-      background: #1d4ed8;
-      color: #fff;
-      border: 1px solid #60a5fa;
-      padding: 7px 14px;
-      border-radius: 99px;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .life-btn:disabled { opacity: 0.4; cursor: not-allowed; }
-    .stop-btn {
-      background: rgba(239, 68, 68, 0.25);
-      border: 1px solid #f87171;
-      color: #fecaca;
-      padding: 8px 14px;
-      border-radius: 10px;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-      width: 100%;
-      margin-top: 8px;
-    }
-    .loading {
-      text-align: center;
-      padding: 30px 10px;
-      color: #cbd5e1;
-      font-size: 15px;
-    }
+    .lifelines { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; gap: 8px; }
+    .life-btn { background: #1d4ed8; color: #fff; border: 1px solid #60a5fa; padding: 7px 14px; border-radius: 99px; font-size: 12px; font-weight: 700; cursor: pointer; }
+    .life-btn:disabled { opacity: 0.4; }
+    .stop-btn { background: rgba(239, 68, 68, 0.25); border: 1px solid #f87171; color: #fecaca; padding: 8px 14px; border-radius: 10px; font-size: 12px; font-weight: 700; cursor: pointer; width: 100%; margin-top: 8px; }
     .hide { display: none; }
     .score-big { font-size: 48px; font-weight: 900; color: #ffd700; text-align: center; margin: 12px 0; }
     .center { text-align: center; }
@@ -193,29 +61,22 @@
   <div class="app">
     <div class="header">
       <div>
-        <span class="badge">🇮🇳 INDIA QUIZ LIVE</span>
-        <span class="mode-pill" id="modePill">ONLINE</span>
+        <span class="badge">INDIA QUIZ LIVE</span>
+        <span class="mode-pill offline" id="modePill">INDIA GK</span>
       </div>
-      <button class="sound-btn" id="soundToggle" title="Sound On/Off">🔊</button>
+      <button type="button" class="sound-btn" id="soundToggle">🔊</button>
     </div>
 
-    <!-- Start Screen -->
     <div id="startScreen">
       <h1>Unlimited Live Quiz</h1>
-      <p class="sub">∞ Endless Questions • Online Live API + Offline India GK Backup • 30s Timer • 50-50 Lifeline • Sounds</p>
-      <button class="start-btn" onclick="startQuiz()">▶ Start Unlimited Quiz</button>
+      <p class="sub">Endless Questions • India GK + Live API • 30s Timer • 50-50 Lifeline • Sounds</p>
+      <button type="button" class="start-btn" id="startBtn">▶ Start Unlimited Quiz</button>
     </div>
 
-    <!-- Loading Screen -->
-    <div id="loadingScreen" class="hide loading">
-      ⚡ Loading Live Questions...
-    </div>
-
-    <!-- Quiz Screen -->
     <div id="quizScreen" class="hide">
       <div class="stats">
         <span id="qCount">Q #1</span>
-        <span id="scoreText">Score: 0 | Streak: 0🔥</span>
+        <span id="scoreText">Score: 0 | Streak: 0</span>
       </div>
       <div class="timer-wrap">
         <div class="timer-bar-bg"><div class="timer-bar" id="timerBar"></div></div>
@@ -223,25 +84,23 @@
       </div>
       <div class="lifelines">
         <span class="cat" id="catText">General Knowledge</span>
-        <button class="life-btn" id="fiftyBtn" onclick="useFiftyFifty()">50-50 Lifeline</button>
+        <button type="button" class="life-btn" id="fiftyBtn">50-50 Lifeline</button>
       </div>
       <div class="question" id="questionText"></div>
       <div class="options" id="optionsBox"></div>
-      <button class="next-btn hide" id="nextBtn" onclick="nextQuestion()">Next Question →</button>
-      <button class="stop-btn" onclick="endQuiz()">🏁 Finish & See Score</button>
+      <button type="button" class="next-btn hide" id="nextBtn">Next Question →</button>
+      <button type="button" class="stop-btn" id="stopBtn">Finish & See Score</button>
     </div>
 
-    <!-- Result Screen -->
     <div id="resultScreen" class="hide center">
-      <h1>🏆 Quiz Summary</h1>
+      <h1>Quiz Summary</h1>
       <div class="score-big" id="finalScore">0 / 0</div>
       <p class="sub" id="resultMsg"></p>
-      <button class="start-btn" onclick="startQuiz()">🔄 Play Again</button>
+      <button type="button" class="start-btn" id="restartBtn">Play Again</button>
     </div>
   </div>
 
   <script>
-    // Offline India GK Backup (25 Questions)
     const offlineQuestions = [
       { c: "Geography", q: "Which is the longest river flowing entirely within India?", o: ["Godavari", "Yamuna", "Ganga", "Narmada"], a: 0 },
       { c: "History", q: "Who was the first President of independent India?", o: ["Jawaharlal Nehru", "Dr. Rajendra Prasad", "Dr. B.R. Ambedkar", "Sardar Patel"], a: 1 },
@@ -272,25 +131,27 @@
 
     let soundOn = true;
     let audioCtx = null;
-    function beep(freq, dur, type = "sine", vol = 0.12) {
-      if (!soundOn) return;
-      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-      const o = audioCtx.createOscillator();
-      const g = audioCtx.createGain();
-      o.type = type; o.frequency.value = freq;
-      g.gain.value = vol;
-      o.connect(g); g.connect(audioCtx.destination);
-      o.start();
-      o.stop(audioCtx.currentTime + dur);
+    function beep(freq, dur, type, vol) {
+      try {
+        if (!soundOn) return;
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        if (!audioCtx) audioCtx = new AC();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+        const o = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        o.type = type || "sine";
+        o.frequency.value = freq;
+        g.gain.value = vol || 0.12;
+        o.connect(g);
+        g.connect(audioCtx.destination);
+        o.start();
+        o.stop(audioCtx.currentTime + dur);
+      } catch (e) {}
     }
-    const playCorrect = () => { beep(523, 0.12); setTimeout(() => beep(659, 0.12), 110); setTimeout(() => beep(784, 0.22), 220); };
-    const playWrong = () => { beep(240, 0.22, "sawtooth", 0.1); setTimeout(() => beep(170, 0.3, "sawtooth", 0.1), 180); };
-    const playTick = () => beep(880, 0.04, "square", 0.04);
-
-    document.getElementById("soundToggle").onclick = (e) => {
-      soundOn = !soundOn;
-      e.target.textContent = soundOn ? "🔊" : "🔇";
-    };
+    function playCorrect() { beep(523, 0.12); setTimeout(() => beep(659, 0.12), 110); setTimeout(() => beep(784, 0.22), 220); }
+    function playWrong() { beep(240, 0.22, "sawtooth", 0.1); setTimeout(() => beep(170, 0.3, "sawtooth", 0.1), 180); }
+    function playTick() { beep(880, 0.04, "square", 0.04); }
 
     function decodeHTML(str) {
       const txt = document.createElement("textarea");
@@ -301,53 +162,166 @@
     let queue = [];
     let qNumber = 0, score = 0, streak = 0, answered = 0;
     let timer = 30, interval = null, autoNextTimeout = null, fiftyUsedThisQ = false;
-    let currentQ = null;
-    let isFetching = false;
+    let currentQ = null, isFetching = false;
 
-    function setModeUI(online) {
-      const pill = document.getElementById("modePill");
-      if (online) {
-        pill.textContent = "LIVE ONLINE";
-        pill.classList.remove("offline");
-      } else {
-        pill.textContent = "OFFLINE INDIA";
-        pill.classList.add("offline");
-      }
-    }
-
-    async function fetchMoreQuestions() {
+    function fetchMoreQuestions() {
       if (isFetching) return;
       isFetching = true;
-      try {
-        const res = await fetch("https://opentdb.com/api.php?amount=15&type=multiple");
-        const data = await res.json();
-        if (data.response_code === 0 && data.results.length > 0) {
-          const parsed = data.results.map(item => {
-            const correct = decodeHTML(item.correct_answer);
-            const opts = [...item.incorrect_answers.map(decodeHTML), correct].sort(() => Math.random() - 0.5);
-            return {
-              c: decodeHTML(item.category),
-              q: decodeHTML(item.question),
-              o: opts,
-              a: opts.indexOf(correct)
-            };
-          });
-          queue.push(...parsed);
-          setModeUI(true);
-        } else {
-          throw new Error("Empty API");
-        }
-      } catch (e) {
-        const shuffled = [...offlineQuestions].sort(() => Math.random() - 0.5);
-        queue.push(...shuffled);
-        setModeUI(false);
-      } finally {
-        isFetching = false;
-      }
+      fetch("https://opentdb.com/api.php?amount=15&type=multiple")
+        .then(r => r.json())
+        .then(data => {
+          if (data.response_code === 0 && data.results && data.results.length > 0) {
+            const parsed = data.results.map(item => {
+              const correct = decodeHTML(item.correct_answer);
+              const opts = item.incorrect_answers.map(decodeHTML).concat([correct]).sort(() => Math.random() - 0.5);
+              return { c: decodeHTML(item.category), q: decodeHTML(item.question), o: opts, a: opts.indexOf(correct) };
+            });
+            queue.push(...parsed);
+            const pill = document.getElementById("modePill");
+            pill.textContent = "LIVE ONLINE";
+            pill.classList.remove("offline");
+          }
+        })
+        .catch(() => {})
+        .finally(() => { isFetching = false; });
     }
 
-    async function startQuiz() {
+    function refillOffline() {
+      const shuffled = offlineQuestions.slice().sort(() => Math.random() - 0.5);
+      queue.push(...shuffled);
+    }
+
+    function startQuiz() {
       clearInterval(interval);
       clearTimeout(autoNextTimeout);
       queue = [];
-      qNumber = 0; score = 0; streak = 0; answered = 0
+      refillOffline();
+      qNumber = 0; score = 0; streak = 0; answered = 0;
+      document.getElementById("startScreen").classList.add("hide");
+      document.getElementById("resultScreen").classList.add("hide");
+      document.getElementById("quizScreen").classList.remove("hide");
+      fetchMoreQuestions();
+      nextQuestion();
+    }
+
+    function nextQuestion() {
+      clearInterval(interval);
+      clearTimeout(autoNextTimeout);
+      if (queue.length < 5) {
+        fetchMoreQuestions();
+        refillOffline();
+      }
+      currentQ = queue.shift();
+      qNumber++;
+      fiftyUsedThisQ = false;
+
+      document.getElementById("fiftyBtn").disabled = false;
+      document.getElementById("qCount").textContent = "Q #" + qNumber;
+      document.getElementById("scoreText").textContent = "Score: " + score + " | Streak: " + streak;
+      document.getElementById("catText").textContent = currentQ.c;
+      document.getElementById("questionText").textContent = currentQ.q;
+      document.getElementById("nextBtn").classList.add("hide");
+
+      const box = document.getElementById("optionsBox");
+      box.innerHTML = "";
+      currentQ.o.forEach((opt, i) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "opt";
+        b.textContent = String.fromCharCode(65 + i) + ". " + opt;
+        b.onclick = () => selectAnswer(i, b);
+        box.appendChild(b);
+      });
+
+      timer = 30;
+      updateTimerUI();
+      interval = setInterval(() => {
+        timer--;
+        updateTimerUI();
+        if (timer <= 10 && timer > 0) playTick();
+        if (timer <= 0) {
+          clearInterval(interval);
+          streak = 0;
+          answered++;
+          playWrong();
+          revealAnswer();
+        }
+      }, 1000);
+    }
+
+    function updateTimerUI() {
+      document.getElementById("timerNum").textContent = timer + "s";
+      document.getElementById("timerBar").style.width = (timer / 30 * 100) + "%";
+    }
+
+    function selectAnswer(i, btn) {
+      clearInterval(interval);
+      answered++;
+      const btns = document.querySelectorAll(".opt");
+      btns.forEach(b => b.disabled = true);
+      if (i === currentQ.a) {
+        score++; streak++;
+        btn.classList.add("correct");
+        playCorrect();
+      } else {
+        streak = 0;
+        btn.classList.add("wrong");
+        btns[currentQ.a].classList.add("correct");
+        playWrong();
+      }
+      document.getElementById("scoreText").textContent = "Score: " + score + " | Streak: " + streak;
+      document.getElementById("nextBtn").classList.remove("hide");
+      autoNextTimeout = setTimeout(nextQuestion, 2200);
+    }
+
+    function revealAnswer() {
+      const btns = document.querySelectorAll(".opt");
+      btns.forEach(b => b.disabled = true);
+      btns[currentQ.a].classList.add("correct");
+      document.getElementById("scoreText").textContent = "Score: " + score + " | Streak: " + streak;
+      document.getElementById("nextBtn").classList.remove("hide");
+      autoNextTimeout = setTimeout(nextQuestion, 2200);
+    }
+
+    function useFiftyFifty() {
+      if (fiftyUsedThisQ) return;
+      fiftyUsedThisQ = true;
+      document.getElementById("fiftyBtn").disabled = true;
+      const btns = document.querySelectorAll(".opt");
+      let removed = 0;
+      for (let i = 0; i < btns.length && removed < 2; i++) {
+        if (i !== currentQ.a) {
+          btns[i].classList.add("hidden");
+          btns[i].disabled = true;
+          removed++;
+        }
+      }
+      beep(600, 0.12);
+    }
+
+    function endQuiz() {
+      clearInterval(interval);
+      clearTimeout(autoNextTimeout);
+      document.getElementById("quizScreen").classList.add("hide");
+      document.getElementById("resultScreen").classList.remove("hide");
+      document.getElementById("finalScore").textContent = score + " / " + answered;
+      const pct = answered > 0 ? Math.round((score / answered) * 100) : 0;
+      document.getElementById("resultMsg").textContent =
+        pct >= 80 ? "Outstanding! True Champion!" :
+        pct >= 50 ? "Great Job! Keep playing to learn more!" :
+        "Good Try! Play again to beat your score!";
+      playCorrect();
+    }
+
+    document.getElementById("startBtn").addEventListener("click", startQuiz);
+    document.getElementById("restartBtn").addEventListener("click", startQuiz);
+    document.getElementById("nextBtn").addEventListener("click", nextQuestion);
+    document.getElementById("fiftyBtn").addEventListener("click", useFiftyFifty);
+    document.getElementById("stopBtn").addEventListener("click", endQuiz);
+    document.getElementById("soundToggle").addEventListener("click", function () {
+      soundOn = !soundOn;
+      this.textContent = soundOn ? "🔊" : "🔇";
+    });
+  </script>
+</body>
+</html>
